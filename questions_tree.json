@@ -51,6 +51,10 @@
         {
           "text": "A cash payment to everyone, replacing minimum wage rules and welfare offices",
           "next": "basic_income_capitalism"
+        },
+        {
+          "text": "A national dividend paid to all consumers, closing the gap between prices and incomes",
+          "next": "social_credit"
         }
       ]
     },
@@ -151,6 +155,10 @@
         {
           "text": "Nested worker and consumer councils planning production democratically, with no markets and no state decrees",
           "next": "parecon"
+        },
+        {
+          "text": "Local planning with computers and artificial intelligence, run by unions",
+          "next": "cyberunionism"
         }
       ]
     },
@@ -221,6 +229,10 @@
         {
           "text": "Land redistributed to peasants and farmed collectively in rural communes",
           "next": "agrarian_socialism"
+        },
+        {
+          "text": "Tariffs and import limits that protect local family businesses from global corporations",
+          "next": "national_distributism"
         }
       ]
     },
@@ -381,6 +393,15 @@
     },
     {
       "id": "state_corporatism"
+    },
+    {
+      "id": "national_distributism"
+    },
+    {
+      "id": "social_credit"
+    },
+    {
+      "id": "cyberunionism"
     }
   ],
   "resource_management": [
@@ -453,6 +474,10 @@
         {
           "text": "Protect domestic industries and producers through tariffs, import restrictions, subsidies and other trade barriers",
           "next": "protectionism"
+        },
+        {
+          "text": "Human waste, as fertiliser to raise crop yields and feed more people",
+          "next": "circulus"
         }
       ]
     },
@@ -506,6 +531,9 @@
     },
     {
       "id": "protectionism"
+    },
+    {
+      "id": "circulus"
     }
   ],
   "culture": [
@@ -688,8 +716,8 @@
       "text": "Who should hold final decision-making power?",
       "options": [
         {
-          "text": "Elected representatives, who pass laws and govern on citizens' behalf",
-          "next": "representative_democracy"
+          "text": "Elected representatives and a constitution, with an elected parliament or president",
+          "next": "a_elected"
         },
         {
           "text": "Citizens themselves, deciding directly or through their own assemblies, councils and guilds",
@@ -706,6 +734,24 @@
         {
           "text": "No one: the state is kept minimal or absent",
           "next": "a_none"
+        }
+      ]
+    },
+    {
+      "id": "a_elected",
+      "text": "How should executive power be distributed?",
+      "options": [
+        {
+          "text": "The parliament holds executive power, and the head of state is ceremonial",
+          "next": "parliamentary_democracy"
+        },
+        {
+          "text": "An elected president holds power alongside a separate head of government",
+          "next": "semi_presidential_democracy"
+        },
+        {
+          "text": "The president holds all executive power, as head of state and head of government",
+          "next": "presidential_democracy"
         }
       ]
     },
@@ -824,6 +870,10 @@
         {
           "text": "Professional management of the state like a company, answerable to shareholders",
           "next": "neocameralism"
+        },
+        {
+          "text": "Philosophical wisdom, moral virtue and devotion to truth",
+          "next": "noocracy"
         }
       ]
     },
@@ -854,6 +904,10 @@
         {
           "text": "A state conceived as a living organism, in which classes, estates, regions and institutions are organs with fixed duties under a guiding central authority",
           "next": "organic_statism"
+        },
+        {
+          "text": "A ruler whose right comes from physical strength and prowess proven in combat",
+          "next": "kratocracy"
         }
       ]
     },
@@ -878,9 +932,6 @@
           "next": "polycentrism"
         }
       ]
-    },
-    {
-      "id": "representative_democracy"
     },
     {
       "id": "referendum_democracy"
@@ -968,6 +1019,21 @@
     },
     {
       "id": "organic_statism"
+    },
+    {
+      "id": "parliamentary_democracy"
+    },
+    {
+      "id": "semi_presidential_democracy"
+    },
+    {
+      "id": "presidential_democracy"
+    },
+    {
+      "id": "kratocracy"
+    },
+    {
+      "id": "noocracy"
     }
   ],
   "nation": [
@@ -1163,6 +1229,10 @@
         {
           "text": "Hold a rival power in check: alliances, bases, aid and deterrence that stop its spread, without seeking its conquest or open war",
           "next": "containment"
+        },
+        {
+          "text": "Using cultural and corporate power to export its culture and enrich its companies abroad",
+          "next": "neo_colonialism"
         }
       ]
     },
@@ -1236,6 +1306,9 @@
     },
     {
       "id": "containment"
+    },
+    {
+      "id": "neo_colonialism"
     }
   ],
   "technology": [
@@ -1419,8 +1492,8 @@
           "next": "permissivism"
         },
         {
-  "text": "Individuals and communities should freely establish their own social relationships and norms, without compulsory conformity or imposed social rules",
-  "next": "social_autonomy"
+          "text": "Individuals and communities should freely establish their own social relationships and norms, without compulsory conformity or imposed social rules",
+          "next": "social_autonomy"
         },
         {
           "text": "To protect people's health, safety and security",
@@ -1493,8 +1566,8 @@
       "id": "permissivism"
     },
     {
-  "id": "social_autonomy"
-},
+      "id": "social_autonomy"
+    },
     {
       "id": "civic_paternalism"
     },
@@ -1625,209 +1698,209 @@
       "id": "panarchy"
     }
   ],
-"philosophy": [
-  {
-    "id": "p1",
-    "text": "What best describes your understanding of knowledge, reality, morality and human existence?",
-    "options": [
-      {
-        "text": "Understanding the world through reason, observation and the foundations of knowledge",
-        "next": "p_know"
-      },
-      {
-        "text": "Understanding the fundamental nature and structure of reality",
-        "next": "p_real"
-      },
-      {
-        "text": "Understanding how people should act and what makes actions morally right or wrong",
-        "next": "p_act"
-      },
-      {
-        "text": "Understanding human existence, purpose and the meaning of life",
-        "next": "p_meaning"
-      }
-    ]
-  },
-  {
-    "id": "p_know",
-    "text": "What is the most reliable foundation for acquiring and evaluating knowledge?",
-    "options": [
-      {
-        "text": "Logical reasoning and deduction can establish fundamental truths independently of sensory experience",
-        "next": "rationalism"
-      },
-      {
-        "text": "Knowledge originates primarily from observation, experience and sensory evidence",
-        "next": "empiricism"
-      },
-      {
-        "text": "Ideas should be evaluated through their practical consequences and their ability to resolve problems",
-        "next": "pragmatism"
-      },
-      {
-        "text": "Only claims that can be verified through the scientific method count as real knowledge, and metaphysical speculation should be set aside",
-        "next": "positivism"
-      },
-      {
-        "text": "Reason and faith are compatible: philosophy can investigate reality, and its conclusions can be completed by religious and theological truth",
-        "next": "thomism"
-      }
-    ]
-  },
-  {
-    "id": "p_real",
-    "text": "How do you understand the fundamental structure of reality?",
-    "options": [
-      {
-        "text": "Everything that exists ultimately belongs to one fundamental underlying reality",
-        "next": "p_one"
-      },
-      {
-        "text": "Reality consists of two fundamentally distinct kinds of existence, such as mind and matter",
-        "next": "dualism"
-      },
-      {
-        "text": "Reality consists of multiple fundamental substances, principles or irreducible forms of existence",
-        "next": "pluralism"
-      }
-    ]
-  },
-  {
-    "id": "p_one",
-    "text": "What do you consider to be the ultimate foundation of existence?",
-    "options": [
-      {
-        "text": "Physical matter and material processes constitute the fundamental basis of everything that exists",
-        "next": "materialism"
-      },
-      {
-        "text": "Material conditions and economic relations are the foundation of society, and ideas and institutions arise from them as history develops",
-        "next": "historical_materialism"
-      },
-      {
-        "text": "Reality is fundamentally grounded in ideas, consciousness or mind rather than physical matter alone",
-        "next": "idealism"
-      },
-      {
-        "text": "Reality is constituted through the active process of thought, rather than existing as a completely independent world outside it",
-        "next": "actual_idealism"
-      },
-      {
-        "text": "All existence forms an interconnected rational whole in which thought, being and reality are ultimately unified",
-        "next": "absolute_idealism"
-      },
-      {
-        "text": "Despite the apparent diversity of the world, everything ultimately derives from a single underlying substance or principle",
-        "next": "monism"
-      },
-      {
-        "text": "Everything that exists belongs to the natural world and should be understood through natural processes rather than supernatural explanations",
-        "next": "naturalism"
-      }
-    ]
-  },
-  {
-    "id": "p_act",
-    "text": "What should fundamentally determine whether an action is morally right?",
-    "options": [
-      {
-        "text": "The consequences of an action, particularly how much overall well-being or suffering it produces",
-        "next": "utilitarianism"
-      },
-      {
-        "text": "Moral duties, principles and obligations that should be respected regardless of their consequences",
-        "next": "deontology"
-      },
-      {
-        "text": "Virtue, reason and self-discipline: a good life means cultivating character and accepting what lies outside our control",
-        "next": "stoicism"
-      },
-      {
-        "text": "The individual's own interests and personal welfare should be the primary basis for moral decisions",
-        "next": "egoism"
-      },
-      {
-        "text": "There are no objectively binding moral principles or universal moral obligations",
-        "next": "amoralism"
-      }
-    ]
-  },
-  {
-    "id": "p_meaning",
-    "text": "How do you understand the meaning and purpose of human existence?",
-    "options": [
-      {
-        "text": "Individuals create meaning through their choices, freedom, responsibility and personal commitments",
-        "next": "existentialism"
-      },
-      {
-        "text": "Existence has no inherent meaning, predetermined purpose or objectively established value",
-        "next": "nihilism"
-      }
-    ]
-  },
-  {
-    "id": "rationalism"
-  },
-  {
-    "id": "empiricism"
-  },
-  {
-    "id": "pragmatism"
-  },
-  {
-    "id": "positivism"
-  },
-  {
-    "id": "thomism"
-  },
-  {
-    "id": "dualism"
-  },
-  {
-    "id": "pluralism"
-  },
-  {
-    "id": "materialism"
-  },
-  {
-    "id": "historical_materialism"
-  },
-  {
-    "id": "idealism"
-  },
-  {
-    "id": "actual_idealism"
-  },
-  {
-    "id": "absolute_idealism"
-  },
-  {
-    "id": "monism"
-  },
-  {
-    "id": "naturalism"
-  },
-  {
-    "id": "utilitarianism"
-  },
-  {
-    "id": "deontology"
-  },
-  {
-    "id": "stoicism"
-  },
-  {
-    "id": "egoism"
-  },
-  {
-    "id": "amoralism"
-  },
-  {
-    "id": "existentialism"
-  },
-  {
-    "id": "nihilism"
-  }
-]
+  "philosophy": [
+    {
+      "id": "p1",
+      "text": "What best describes your understanding of knowledge, reality, morality and human existence?",
+      "options": [
+        {
+          "text": "Understanding the world through reason, observation and the foundations of knowledge",
+          "next": "p_know"
+        },
+        {
+          "text": "Understanding the fundamental nature and structure of reality",
+          "next": "p_real"
+        },
+        {
+          "text": "Understanding how people should act and what makes actions morally right or wrong",
+          "next": "p_act"
+        },
+        {
+          "text": "Understanding human existence, purpose and the meaning of life",
+          "next": "p_meaning"
+        }
+      ]
+    },
+    {
+      "id": "p_know",
+      "text": "What is the most reliable foundation for acquiring and evaluating knowledge?",
+      "options": [
+        {
+          "text": "Logical reasoning and deduction can establish fundamental truths independently of sensory experience",
+          "next": "rationalism"
+        },
+        {
+          "text": "Knowledge originates primarily from observation, experience and sensory evidence",
+          "next": "empiricism"
+        },
+        {
+          "text": "Ideas should be evaluated through their practical consequences and their ability to resolve problems",
+          "next": "pragmatism"
+        },
+        {
+          "text": "Only claims that can be verified through the scientific method count as real knowledge, and metaphysical speculation should be set aside",
+          "next": "positivism"
+        },
+        {
+          "text": "Reason and faith are compatible: philosophy can investigate reality, and its conclusions can be completed by religious and theological truth",
+          "next": "thomism"
+        }
+      ]
+    },
+    {
+      "id": "p_real",
+      "text": "How do you understand the fundamental structure of reality?",
+      "options": [
+        {
+          "text": "Everything that exists ultimately belongs to one fundamental underlying reality",
+          "next": "p_one"
+        },
+        {
+          "text": "Reality consists of two fundamentally distinct kinds of existence, such as mind and matter",
+          "next": "dualism"
+        },
+        {
+          "text": "Reality consists of multiple fundamental substances, principles or irreducible forms of existence",
+          "next": "pluralism"
+        }
+      ]
+    },
+    {
+      "id": "p_one",
+      "text": "What do you consider to be the ultimate foundation of existence?",
+      "options": [
+        {
+          "text": "Physical matter and material processes constitute the fundamental basis of everything that exists",
+          "next": "materialism"
+        },
+        {
+          "text": "Material conditions and economic relations are the foundation of society, and ideas and institutions arise from them as history develops",
+          "next": "historical_materialism"
+        },
+        {
+          "text": "Reality is fundamentally grounded in ideas, consciousness or mind rather than physical matter alone",
+          "next": "idealism"
+        },
+        {
+          "text": "Reality is constituted through the active process of thought, rather than existing as a completely independent world outside it",
+          "next": "actual_idealism"
+        },
+        {
+          "text": "All existence forms an interconnected rational whole in which thought, being and reality are ultimately unified",
+          "next": "absolute_idealism"
+        },
+        {
+          "text": "Despite the apparent diversity of the world, everything ultimately derives from a single underlying substance or principle",
+          "next": "monism"
+        },
+        {
+          "text": "Everything that exists belongs to the natural world and should be understood through natural processes rather than supernatural explanations",
+          "next": "naturalism"
+        }
+      ]
+    },
+    {
+      "id": "p_act",
+      "text": "What should fundamentally determine whether an action is morally right?",
+      "options": [
+        {
+          "text": "The consequences of an action, particularly how much overall well-being or suffering it produces",
+          "next": "utilitarianism"
+        },
+        {
+          "text": "Moral duties, principles and obligations that should be respected regardless of their consequences",
+          "next": "deontology"
+        },
+        {
+          "text": "Virtue, reason and self-discipline: a good life means cultivating character and accepting what lies outside our control",
+          "next": "stoicism"
+        },
+        {
+          "text": "The individual's own interests and personal welfare should be the primary basis for moral decisions",
+          "next": "egoism"
+        },
+        {
+          "text": "There are no objectively binding moral principles or universal moral obligations",
+          "next": "amoralism"
+        }
+      ]
+    },
+    {
+      "id": "p_meaning",
+      "text": "How do you understand the meaning and purpose of human existence?",
+      "options": [
+        {
+          "text": "Individuals create meaning through their choices, freedom, responsibility and personal commitments",
+          "next": "existentialism"
+        },
+        {
+          "text": "Existence has no inherent meaning, predetermined purpose or objectively established value",
+          "next": "nihilism"
+        }
+      ]
+    },
+    {
+      "id": "rationalism"
+    },
+    {
+      "id": "empiricism"
+    },
+    {
+      "id": "pragmatism"
+    },
+    {
+      "id": "positivism"
+    },
+    {
+      "id": "thomism"
+    },
+    {
+      "id": "dualism"
+    },
+    {
+      "id": "pluralism"
+    },
+    {
+      "id": "materialism"
+    },
+    {
+      "id": "historical_materialism"
+    },
+    {
+      "id": "idealism"
+    },
+    {
+      "id": "actual_idealism"
+    },
+    {
+      "id": "absolute_idealism"
+    },
+    {
+      "id": "monism"
+    },
+    {
+      "id": "naturalism"
+    },
+    {
+      "id": "utilitarianism"
+    },
+    {
+      "id": "deontology"
+    },
+    {
+      "id": "stoicism"
+    },
+    {
+      "id": "egoism"
+    },
+    {
+      "id": "amoralism"
+    },
+    {
+      "id": "existentialism"
+    },
+    {
+      "id": "nihilism"
+    }
+  ]
 }

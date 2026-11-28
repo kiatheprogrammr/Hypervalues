@@ -21,6 +21,7 @@
 
         <div id="results-panel" class="results-panel" style="display: none;">
             <div id="label"></div>
+            <div id="result-pictures" style="display:none"></div>
             <div id="closest-section" style="display: none;">
                 <div id="closest-list"></div>
             </div>
@@ -53,6 +54,8 @@
     </div>
 
     <script src="data.js"></script>
+    <script src="pictures/pictures_data.js"></script>
+    <script src="pictures.js"></script>
     <script src="ideology_matrix.js"></script>
     <script src="ideology_history.js"></script>
     <script src="ideology_map_3d.js"></script>
@@ -158,6 +161,7 @@
             const best = ranked[0];
             const closestMatches = ranked.slice(1);
 
+            HVPictures.mount(byId('result-pictures'), best ? best.label : '', { max: 3 });
             labelDiv.className = 'label-bubble';
             labelDiv.style.backgroundColor = best ? (labelColors[best.label] || '#7a7a7a') : '#7a7a7a';
             labelDiv.style.color = best ? hvInk.onFill((labelColors[best.label] || '#7a7a7a').slice(0, 7)) : '#ffffff';

@@ -213,3 +213,10 @@ input[type="text"], input[type="search"], select, textarea { border-radius: 12px
     .home-copy h1 .w { opacity: 1; transform: none; }
     .reveal { opacity: 1; transform: none; }
 }
+
+/* Pictures of an ideology (pictures.js) */
+.hv-pictures { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; justify-content: center; }
+.hv-pictures figure { margin: 0; max-width: 220px; flex: 1 1 160px; }
+.hv-pictures img { width: 100%; height: 200px; object-fit: contain; border-radius: 10px; background: var(--accent-soft); }
+.hv-pictures figcaption { font-size: 11px; line-height: 1.35; opacity: .75; margin-top: 4px; overflow-wrap: anywhere; }
+.hv-pictures figcaption a { color: inherit; }

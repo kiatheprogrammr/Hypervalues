@@ -19,6 +19,7 @@
 
         <div class="description-box">
             <p id="ideology-description"></p>
+            <div id="ideology-pictures" style="display:none"></div>
         </div>
 
         <div class="button-container">
@@ -30,6 +31,8 @@
     </div>
 
     <script src="data.js"></script>
+    <script src="pictures/pictures_data.js"></script>
+    <script src="pictures.js"></script>
     <script src="ideology_matrix.js"></script>
     <script src="ideology_history.js"></script>
     <script src="ideology_map_3d.js"></script>
@@ -60,6 +63,7 @@
             originalSign.style.display = 'none';
             descEl.innerText = descriptions[itemId] || "Description coming soon!";
             buildViewer(itemId);
+            HVPictures.mount(document.getElementById('ideology-pictures'), itemId);
             const map = document.getElementById('ideology-map');
             map.style.display = '';
             HV3DMap.render(map, { selected: itemId });

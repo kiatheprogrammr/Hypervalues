@@ -1661,6 +1661,10 @@
         {
           "text": "Not tied to territory at all: overlapping governments that people join or leave freely, wherever they live, each with its own laws and services",
           "next": "panarchy"
+        },
+        {
+          "text": "One unitary state that keeps sovereignty and one set of laws, but hands most administration and spending to local governments without constitutionally guaranteeing their powers",
+          "next": "decentralised_unitarism"
         }
       ]
     },
@@ -1696,6 +1700,9 @@
     },
     {
       "id": "panarchy"
+    },
+    {
+      "id": "decentralised_unitarism"
     }
   ],
   "philosophy": [
@@ -1762,6 +1769,10 @@
         {
           "text": "Reality consists of multiple fundamental substances, principles or irreducible forms of existence",
           "next": "pluralism"
+        },
+        {
+          "text": "Things are defined by their relations: underlying structures of language, society and culture, not isolated individuals, shape what exists and what it means",
+          "next": "structuralism"
         }
       ]
     },
@@ -1901,6 +1912,9 @@
     },
     {
       "id": "nihilism"
+    },
+    {
+      "id": "structuralism"
     }
   ]
 }

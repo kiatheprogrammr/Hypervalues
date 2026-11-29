@@ -2,7 +2,7 @@
 (function loadScheme() {
     if (document.querySelector('link[href^="style-hv.css"]')) return;
     const link = document.createElement('link');
-    link.rel = 'stylesheet'; link.href = 'style-hv.css?v=4.2';
+    link.rel = 'stylesheet'; link.href = 'style-hv.css?v=4.21.1';
     document.head.appendChild(link);
 })();
 

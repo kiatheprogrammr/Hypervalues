@@ -214,7 +214,8 @@ const resultsMapping = {
         "suzerainty": "Suzerainty",
         "anti_organizationalism": "Anti-Organizationalism",
         "patchwork": "Patchwork",
-        "panarchy": "Panarchy"
+        "panarchy": "Panarchy",
+        "decentralised_unitarism": "Decentralised Unitarism"
     },
     "philosophy": {
         "rationalism": "Rationalism",
@@ -237,7 +238,8 @@ const resultsMapping = {
         "absolute_idealism": "Absolute Idealism",
         "actual_idealism": "Actual Idealism",
         "positivism": "Positivism",
-        "thomism": "Thomism"
+        "thomism": "Thomism",
+        "structuralism": "Structuralism"
     }
 };
 
@@ -304,7 +306,8 @@ const ideologyGroups = {
         "National Social Capitalism",
         "Right-State Liberalism",
         "Monarquia Syndicalista",
-        "Serenissimism"
+        "Serenissimism",
+        "Korwinizm"
     ],
     "Conservative": [
         "National Conservatism",
@@ -377,7 +380,8 @@ const ideologyGroups = {
         "Social-Helveticism",
         "Left Kemalism",
         "Longism",
-        "Czechoslovak National Socialism"
+        "Czechoslovak National Socialism",
+        "Social Credit Theory"
     ],
     "Liberal": [
         "Classical Liberalism",
@@ -402,7 +406,8 @@ const ideologyGroups = {
         "Tsaingwenism",
         "Techno-Social Liberalism",
         "Liberal Imperialism",
-        "Liberal Meritocracy"
+        "Liberal Meritocracy",
+        "Warsaw Positivism"
     ],
     "Socialist": [
         "Christian Socialism",
@@ -1112,7 +1117,10 @@ const labelMapping = {
     "state_socialism|collective_distribution|social_progressivism|partocracy|cultural_nationalism|alter_globalism|industrialism|disciplinarianism|centralism": "Ho Chi Minh Thought",
     "cyberunionism|collective_distribution|social_progressivism|communalism|Cosmopolitanism|alter_globalism|prometheanism|permissivism|subsidiarity": "Fully Automated Luxury Gay Space Communism",
     "agrarian_socialism|collective_distribution|social_progressivism|communalism|communitarianism|alter_globalism|agrarianism|reputationalism|subsidiarity": "Neozapatism",
-    "utopian_socialism|social_progressivism|communalism|communitarianism|pacifism|civil_libertarianism": "Owenism"
+    "utopian_socialism|social_progressivism|communalism|communitarianism|pacifism|civil_libertarianism": "Owenism",
+    "laissez_faire|flat_taxation|reactionaryism|absolute|cultural_nationalism|Non_Interventionism|legal_moralism|decentralised_unitarism": "Korwinizm",
+    "paternalistic_capitalism|Progressive_Taxation|conservative_liberalism|constitutional|civic_nationalism|pacifism|industrialism|civic_paternalism": "Warsaw Positivism",
+    "social_credit|organic_democracy|communitarianism|Non_Interventionism|post_industrialism|subsidiarity": "Social Credit Theory"
 };
 
 const labelColors = {
@@ -1401,7 +1409,10 @@ const labelColors = {
     "Ho Chi Minh Thought": "#fc1717",
     "Fully Automated Luxury Gay Space Communism": "#9c3068",
     "Neozapatism": "#521715",
-    "Owenism": "#e08369"
+    "Owenism": "#e08369",
+    "Korwinizm": "#8b1a1a",
+    "Warsaw Positivism": "#d9a441",
+    "Social Credit Theory": "#2e8b57"
 };
 
 const descriptions = {
@@ -1887,7 +1898,12 @@ const descriptions = {
     "Ho Chi Minh Thought": "A revolutionary communist ideology combining Marxism-Leninism with Vietnamese nationalism, anti-imperialism, and patriotism. It advocates national independence, socialist development, workers' and peasants' unity, and a strong, disciplined revolutionary state, emphasizing self-reliance, collective solidarity, and social equality.",
     "Fully Automated Luxury Gay Space Communism": "A post-scarcity, libertarian-left internet ideology popularized by Aaron Bastani's concept of 'Fully Automated Luxury Communism.' It envisions an egalitarian, stateless society where full cybernetic automation, space colonization, and abundant clean energy abolish wage labor and material scarcity, liberating humanity to pursue communal self-governance, queer liberation, radical personal autonomy, and leisure.",
     "Neozapatism": "A libertarian-left movement originating from the Chiapas conflict and deriving itself from the revolutionary teachings of Emiliano Zapata. It combines indigenous autonomy, direct democracy through popular assemblies and caracoles, cooperative agrarian subsistence, and a refusal to seize state power, operating under the principle of 'leading by obeying' (mandar obedeciendo).",
-    "Owenism": "A variant of utopian socialism that believes in creating Socialism by renting a plentiful area of land to establish said ″socialist utopia″ where everyone can redistribute the means of production in peace through class collabration, including the bourgeoisie who would willingly give up their wealth to live in the utopia."
+    "Owenism": "A variant of utopian socialism that believes in creating Socialism by renting a plentiful area of land to establish said ″socialist utopia″ where everyone can redistribute the means of production in peace through class collabration, including the bourgeoisie who would willingly give up their wealth to live in the utopia.",
+    "decentralised_unitarism": "A unitary state in which sovereignty stays with the national government, but most administration, spending and everyday decisions are handed down to local authorities. Unlike federalism, these local powers are delegated rather than constitutionally guaranteed, so the centre can in principle revise or withdraw them. It keeps one national law and one legal order while keeping government close to the people.",
+    "structuralism": "A philosophical approach holding that things, people and meanings are defined by the underlying structures and relations they belong to, not by their isolated nature or individual intentions. Developed in linguistics, anthropology and sociology by thinkers such as Saussure and Lévi-Strauss, it explains society and culture through systems of rules, signs, roles and institutions that shape individual choices.",
+    "Korwinizm": "The ideology of the Polish politician Janusz Korwin-Mikke: radical economic liberalism and a minimal state combined with monarchism, social conservatism and open scepticism of democracy. It wants almost no taxes, regulation or welfare, a unitary Poland in which most power is left to local government, and a king or other non-democratic head of state in place of mass democratic politics.",
+    "Warsaw Positivism": "A Polish intellectual movement that followed the failed January Uprising of 1863, led by writers such as Aleksander Świętochowski, Bolesław Prus and Eliza Orzeszkowa. It rejected armed insurrection and romantic nationalism in favour of \"organic work\" and \"work at the foundations\": education, science, economic modernisation and gradual social reform, with a secular, rationalist outlook and a civic duty to lift up the poor.",
+    "Social Credit Theory": "Douglas Social Credit is an economic ideology developed by C.H. Douglas that argues modern industrial economies inherently fail to distribute enough purchasing power to consumers to buy the total goods produced. To bridge this gap without causing inflation or relying on private bank debt, the theory proposes that the state issue debt-free money directly to citizens as a \"National Dividend\" and subsidize retail prices through a \"Just Price\" mechanism. Ultimately, it seeks to decentralize economic power, free individuals from compulsory wage labor as automation increases, and align financial systems with the real productive capacity of society"
 };
 
 // Definition-based stance of each ideology: value id : score, from -1 (the ideology opposes it) to +1 (it matches it).
@@ -2009,7 +2025,7 @@ const ideologyScores = {
     "Social Democracy": "social_market:0.7|Progressive_Taxation:0.8|social_progressivism:0.6|civic_paternalism:0.6|Internationalism:0.5|keynesianism:0.5|laissez_faire:-0.8|communization:-0.7|ghent_system:0.4|regressive_taxation:-0.8|deliberative_democracy:0.4|utilitarianism:0.5|pragmatism:0.5|pluralism:0.32|empiricism:0.3|parliamentary_democracy:0.8|semi_presidential_democracy:0.8|presidential_democracy:0.8",
     "Conservative Social Democracy": "conservatism:0.6|communitarianism:0.6|social_market:0.5|Progressive_Taxation:0.6|ghent_system:0.4|individualism:-0.27|utilitarianism:0.5|pragmatism:0.5|empiricism:0.3|idealism:0.2|stoicism:0.2|pluralism:0.15|parliamentary_democracy:0.8|semi_presidential_democracy:0.8|presidential_democracy:0.8",
     "Social Distributism": "social_distributism:1|communitarianism:0.7|Progressive_Taxation:0.5|alter_globalism:0.5|laissez_faire:-0.8|state_socialism:-0.6|distributism:0.6|organic_democracy:0.5|historical_materialism:-0.35|thomism:0.55|individualism:-0.41|deontology:0.6|nihilism:-0.6|idealism:0.5|materialism:-0.4|naturalism:-0.39|dualism:0.31|parliamentary_democracy:0.8|social_credit:0.5",
-    "Eurocommunism": "civil_liberalism:0.5|Internationalism:0.4|Progressive_Taxation:0.5|partocracy:-0.7|historical_materialism:0.85|absolute_idealism:-0.55|individualism:0.39|idealism:-0.8|materialism:0.6|pluralism:0.49|naturalism:0.41|rationalism:0.4|empiricism:0.4|parliamentary_democracy:0.8|semi_presidential_democracy:0.8|presidential_democracy:0.8",
+    "Eurocommunism": "civil_liberalism:0.5|Internationalism:0.4|Progressive_Taxation:0.5|partocracy:-0.7|historical_materialism:0.85|absolute_idealism:-0.55|individualism:0.39|idealism:-0.8|materialism:0.6|pluralism:0.49|naturalism:0.41|rationalism:0.4|empiricism:0.4|parliamentary_democracy:0.8|semi_presidential_democracy:0.8|presidential_democracy:0.8|structuralism:0.5",
     "Liberal Socialism": "market_socialism:0.8|civil_liberalism:0.8|Progressive_Taxation:0.5|partocracy:-0.8|totalism:-1|state_enterprise_revenue:0.5|deliberative_democracy:0.5|absolute_idealism:0.35|individualism:0.77|deontology:0.62|pluralism:0.62|existentialism:0.56|monism:-0.5|rationalism:0.45|utilitarianism:0.33|naturalism:0.26|parliamentary_democracy:0.8|semi_presidential_democracy:0.8|presidential_democracy:0.8",
     "Social Georgism": "lvt:1|mixed_lvt:0.6|social_market:0.5|social_progressivism:0.5|utilitarianism:0.5|pragmatism:0.5|empiricism:0.3|pluralism:0.15|parliamentary_democracy:0.8|semi_presidential_democracy:0.8|presidential_democracy:0.8",
     "Agrarian Social Democracy": "agrarianism:0.9|communitarianism:0.7|social_distributism:0.5|Progressive_Taxation:0.5|individualism:-0.31|utilitarianism:0.5|pragmatism:0.5|empiricism:0.3|pluralism:0.15|parliamentary_democracy:0.8|semi_presidential_democracy:0.8|presidential_democracy:0.8",
@@ -2190,7 +2206,10 @@ const ideologyScores = {
     "Ho Chi Minh Thought": "state_socialism:1|agrarian_socialism:0.8|collective_distribution:1|state_enterprise_revenue:0.8|social_progressivism:1|partocracy:1|cultural_nationalism:1|alter_globalism:1|industrialism:1|disciplinarianism:1|centralism:1",
     "Fully Automated Luxury Gay Space Communism": "cyberunionism:1|collective_distribution:1|social_progressivism:1|communalism:1|digital_democracy:0.8|Cosmopolitanism:1|alter_globalism:1|pacifism:0.8|prometheanism:1|extropianism:0.8|permissivism:1|subsidiarity:1",
     "Neozapatism": "agrarian_socialism:1|free_socialism:0.8|collective_distribution:1|social_progressivism:1|communalism:1|communitarianism:1|alter_globalism:1|agrarianism:1|reputationalism:1|subsidiarity:1|confederalism:0.8|municipalism:0.8",
-    "Owenism": "utopian_socialism:1|market_socialism:0.8|social_progressivism:1|communalism:1|communitarianism:1|pacifism:1|civil_libertarianism:1"
+    "Owenism": "utopian_socialism:1|market_socialism:0.8|social_progressivism:1|communalism:1|communitarianism:1|pacifism:1|civil_libertarianism:1",
+    "Korwinizm": "laissez_faire:1|flat_taxation:0.6|reactionaryism:1|absolute:0.5|semi_constitutional:0.5|minarchism:0.7|cultural_nationalism:0.6|individualism:0.7|Non_Interventionism:0.5|legal_moralism:0.5|decentralised_unitarism:1|rationalism:0.6|state_socialism:-1|parecon:-0.8|state_enterprise_revenue:-0.8|parliamentary_democracy:-0.7|semi_presidential_democracy:-0.7|presidential_democracy:-0.7|progressivism:-0.8",
+    "Warsaw Positivism": "paternalistic_capitalism:1|Progressive_Taxation:0.3|conservative_liberalism:1|secular_humanism:0.7|progressivism:0.5|constitutional:0.7|meritocracy:0.7|civic_nationalism:0.8|cultural_nationalism:0.5|communitarianism:0.4|pacifism:0.6|Non_Interventionism:0.4|industrialism:1|instrumentalism:0.5|civic_paternalism:0.6|positivism:1|empiricism:0.7|pragmatism:0.5|utilitarianism:0.5|rationalism:0.4|materialism:0.3|reactionaryism:-0.8|theocracy:-0.6",
+    "Social Credit Theory": "social_credit:1|basic_income_capitalism:0.5|organic_democracy:0.4|technocracy:0.3|communitarianism:0.5|individualism:0.4|Non_Interventionism:0.3|post_industrialism:0.6|industrialism:0.4|subsidiarity:0.6|pragmatism:0.4|empiricism:0.3|laissez_faire:-0.8|state_socialism:-0.5|corporatocracy:-0.7"
 };;;;;
 
 // Secret ideologies: scored like all others, but not listed or plotted until one is a result.
@@ -2388,5 +2407,7 @@ const iconSources = {
     "presidential_democracy": "Created by DaLirker21 on Discord",
     "kratocracy": "https://wiki.polcompball.co.uk/Kraterocracy",
     "noocracy": "https://wiki.polcompball.co.uk/Noocracy",
-    "neo_colonialism": "https://wiki.polcompball.co.uk/File:Neolib_flag.svg"
+    "neo_colonialism": "https://wiki.polcompball.co.uk/File:Neolib_flag.svg",
+    "decentralised_unitarism": "",
+    "structuralism": ""
 };

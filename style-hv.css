@@ -220,3 +220,38 @@ input[type="text"], input[type="search"], select, textarea { border-radius: 12px
 .hv-pictures img { width: 100%; height: 200px; object-fit: contain; border-radius: 10px; background: var(--accent-soft); }
 .hv-pictures figcaption { font-size: 11px; line-height: 1.35; opacity: .75; margin-top: 4px; overflow-wrap: anywhere; }
 .hv-pictures figcaption a { color: inherit; }
+
+/* 4.21.1: phone fit, less lag, clean pictures */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+html, body { max-width: 100%; overflow-x: hidden; }
+*, *::before, *::after { box-sizing: border-box; }
+img, svg, video, iframe, canvas { max-width: 100%; }
+a, button, label, input, select { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+.main-container { width: 100%; max-width: 100%; }
+h1, h2, h3, h4, p, li, a, figcaption, td, th { overflow-wrap: anywhere; }
+pre, code { max-width: 100%; overflow-x: auto; white-space: pre-wrap; }
+table { max-width: 100%; }
+
+/* pictures take the size of the image itself: no coloured or white bars around it */
+.hv-pictures figure { display: flex; flex-direction: column; align-items: center; background: none; }
+.hv-pictures img { width: auto; max-width: 100%; height: auto; max-height: 200px; object-fit: contain; background: none; border-radius: 8px; display: block; }
+.hv-pictures figcaption { text-align: center; opacity: .8; }
+
+/* long pages only paint what is on screen */
+.description-box, .hv-pictures figure { content-visibility: auto; contain-intrinsic-size: auto 240px; }
+
+@media (max-width: 860px), (pointer: coarse) {
+    * { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+    .hv-topbar { background: var(--bg-color); }
+    body { animation: none; }
+    #buttons.cards > .answer-card, #buttons.cards > button.answer-card { animation: none; filter: none; }
+    .hv-ripple, .hv-pictures figure { box-shadow: none; }
+}
+@media (max-width: 700px) {
+    .main-container { padding-left: 14px; padding-right: 14px; }
+    h1 { font-size: clamp(1.6rem, 8vw, 2.2rem); }
+    .button-container { flex-wrap: wrap; }
+    .button-container > button, .button-container > a { max-width: 100%; }
+    .hv-pictures figure { flex: 1 1 130px; max-width: 46%; }
+    .hv-pictures img { max-height: 150px; }
+}

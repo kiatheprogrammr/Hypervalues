@@ -80,7 +80,7 @@ const HV3DMap = (() => {
     const pointers = new Map();
 
     function paint() {
-      const dpr = Math.min(devicePixelRatio || 1, 2), rect = canvas.getBoundingClientRect();
+      const dpr = Math.min(devicePixelRatio || 1, matchMedia('(pointer: coarse)').matches ? 1.5 : 2), rect = canvas.getBoundingClientRect();
       const bw = Math.round(rect.width * dpr), bh = Math.round(rect.height * dpr);
       if (canvas.width !== bw || canvas.height !== bh) { canvas.width = bw; canvas.height = bh; }
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);

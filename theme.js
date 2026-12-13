@@ -2,7 +2,7 @@
 (function loadScheme() {
     if (document.querySelector('link[href^="style-hv.css"]')) return;
     const link = document.createElement('link');
-    link.rel = 'stylesheet'; link.href = 'style-hv.css?v=4.3';
+    link.rel = 'stylesheet'; link.href = 'style-hv.css?v=4.3.1';
     document.head.appendChild(link);
 })();
 
@@ -88,12 +88,12 @@ function buildTopbar() {
     brand.className = 'hv-brand'; brand.href = 'index.html'; brand.setAttribute('aria-label', 'Hypervalues, home');
     const logo = document.createElement('span'); logo.className = 'brand-mark'; logo.textContent = 'H'; logo.setAttribute('aria-hidden', 'true');
     const name = document.createElement('span'); name.textContent = 'Hypervalues';
-    const ver = document.createElement('span'); ver.className = 'hv-ver'; ver.textContent = 'v4.3';
+    const ver = document.createElement('span'); ver.className = 'hv-ver'; ver.textContent = 'v4.3.1';
     brand.append(logo, name, ver);
 
     const nav = document.createElement('nav');
     nav.className = 'hv-nav'; nav.id = 'hv-nav'; nav.setAttribute('aria-label', 'Main');
-    [['Start', 'Instruction.html'], ['Values', 'values.html'], ['Ideologies', 'ideologies.html'], ['Compare', 'compare.html#m=i'],
+    [['Start', 'Instruction.html'], ['Values', 'values.html'], ['Ideologies', 'ideologies.html'], ['Entities', 'entities.html'], ['Compare', 'compare.html#m=i'],
      ['Tensions', 'tensions.html'], ['Axes', 'axes.html'], ['Changelog', 'changelog.html']].forEach(([label, href]) => {
         const a = document.createElement('a');
         a.href = href; a.textContent = label;
@@ -150,7 +150,7 @@ function buildTopbar() {
 
 // Quick jump: press / or Ctrl+K (Cmd+K) to search pages and ideologies
 function paletteItems() {
-    const pages = [['Take the test', 'Instruction.html'], ['Values', 'values.html'], ['Ideologies', 'ideologies.html'], ['Compare ideologies', 'compare.html#m=i'],
+    const pages = [['Take the test', 'Instruction.html'], ['Values', 'values.html'], ['Ideologies', 'ideologies.html'], ['Entities', 'entities.html'], ['Compare ideologies', 'compare.html#m=i'],
         ['Your tensions', 'tensions.html'], ['Custom axes', 'axes.html'], ['Custom results', 'Instruction.html?mode=custom'], ['Changelog', 'changelog.html'], ['License', 'licpage.html']];
     const items = pages.map(([label, href]) => ({ label, href, kind: 'Page' }));
     items.push({ label: 'Switch light / dark mode', action: () => toggleTheme(), kind: 'Action' });

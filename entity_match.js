@@ -86,13 +86,13 @@ const HVEntities = (function () {
             body.innerHTML = '';
             const list = tabs ? items.filter(x => tabs[i][1](x.it)) : items, c = closestBy(answers, list);
             if (!c) { body.append(el('p', 'ent-hint', 'Nothing in this group yet.')); return; }
-            const top = el('div', 'ent-top'), who = el('div'); who.append(el('b', '', c.best.it.name), el('p', 'ent-hint', sub(c.best.it)));
+            const top = el('div', 'ent-top'), who = el('div'); who.append(el('b', '', c.best.it.n), el('p', 'ent-hint', sub(c.best.it)));
             top.append(media(c.best.it, 72), who, ring(c.best.s, 64));
             body.append(top, el('p', 'ent-hint', `${band(c.best.s)} · typical gap ${gapOf(c.best.s)} points per value`), why(answers, c.best.it));
             if (c.by.length) { body.append(el('p', 'ent-eyebrow', 'Also close, by dimension'));
-                const g = el('div', 'ent-by3'); c.by.forEach(x => { const d = el('div', 'ent-by'); d.append(media(x.it, 36), el('span', 'ent-mono', x.dim), el('b', '', x.it.name), el('span', 'ent-mono', x.s.toFixed(0) + '%')); g.append(d); }); body.append(g); }
+                const g = el('div', 'ent-by3'); c.by.forEach(x => { const d = el('div', 'ent-by'); d.append(media(x.it, 36), el('span', 'ent-mono', x.dim), el('b', '', x.it.n), el('span', 'ent-mono', x.s.toFixed(0) + '%')); g.append(d); }); body.append(g); }
             body.append(el('p', 'ent-eyebrow', 'Furthest from you'));
-            const chips = el('p', 'ent-chips'); c.far.forEach(x => chips.append(el('span', 'ent-chip', x.it.name))); body.append(chips);
+            const chips = el('p', 'ent-chips'); c.far.forEach(x => chips.append(el('span', 'ent-chip', x.it.n))); body.append(chips);
         };
         if (tabs) { const row = el('p', 'ent-chips'); tabs.forEach(([l], i) => { const b = el('button', 'ent-chip'); b.type = 'button'; b.textContent = l; b.setAttribute('aria-pressed', i === 0 ? 'true' : 'false');
             b.onclick = () => { row.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false')); show(i); }; row.append(b); }); container.append(row); }
@@ -115,7 +115,7 @@ const HVEntities = (function () {
             const view = nat.filter(n => reg === 'World' || ISO[n.it.iso] === reg), by = Object.fromEntries(view.map(n => [n.it.iso, n]));
             const lo = Math.min(...view.map(n => n.s)), hi = Math.max(...view.map(n => n.s)), bucket = s => hi === lo ? 4 : Math.min(4, Math.floor((s - lo) / (hi - lo) * 5));
             hint.innerHTML = ''; hint.append(view.length ? `${reg === 'World' ? 'Worldwide' : 'In ' + reg}, the present-day country closest to you is ` : 'No country data for this region.');
-            if (view.length) { hint.append(el('b', '', view[0].it.name), ` at ${view[0].s.toFixed(0)}%.`); }
+            if (view.length) { hint.append(el('b', '', view[0].it.n), ` at ${view[0].s.toFixed(0)}%.`); }
             svg.setAttribute('viewBox', HV_WORLD.regions.vb[reg].join(' ')); svg.innerHTML = '';
             Object.entries(HV_WORLD.paths).forEach(([c, d]) => {
                 const p = document.createElementNS(ns, 'path'); p.setAttribute('d', d); const n = by[c]; p.setAttribute('class', n ? 'ent-land has' : 'ent-land');
@@ -156,5 +156,5 @@ const HVEntities = (function () {
         panel(all[3], 'Houses and bodies', answers, of(e => e.t === 'house' || e.t === 'body'), [['Houses', e => e.t === 'house'], ['Bodies', e => e.t === 'body']]);
         worldMap(all[4], ranked); reading(all[5], ranked);
     }
-    return { rank, explain, closestBy, score, flat, renderAll };
+    return { rank, explain, closestBy, score, flat, renderAll, media, band };
 })();

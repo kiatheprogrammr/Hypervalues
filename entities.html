@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HyperValues - All Entities</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="icon.svg">
+    <script src="theme.js"></script>
+    <script src="linebreak.js"></script>
+</head>
+<body>
+    <div class="main-container">
+        <h1>All Entities</h1>
+        <p class="intro-text">Every figure, party, nation, house and body, with its score on each value. Entities come from HyperAxes. Open one to see what it stands for; if you have taken the test, each shows how close it is to you.</p>
+        <div class="ins-section ent-section" style="padding:20px">
+            <p id="ent-types" class="ent-chips"></p>
+            <p id="ent-eras" class="ent-chips"></p>
+            <input id="ent-search" type="search" placeholder="Search by name" aria-label="Search entities" style="width:100%;padding:10px 14px;border-radius:12px;border:1px solid var(--border-color);background:var(--surface-2);color:var(--text-primary);font:inherit">
+            <p id="ent-count" class="ent-hint"></p>
+            <div id="ent-list" class="ent-rank"></div>
+        </div>
+        <div id="buttons" style="margin-top: 40px; padding-bottom: 60px;"><button onclick="location.href='index.html'">Back</button></div>
+    </div>
+    <script src="data.js"></script>
+    <script src="scoring.js"></script>
+    <script src="entities.js"></script>
+    <script src="world_data.js"></script>
+    <script src="books.js"></script>
+    <script src="entity_match.js"></script>
+    <script>
+        const answers = HV.loadAnswers(), mine = {};
+        HVEntities.rank(answers).forEach(x => { mine[x.it.i] = x.s; });
+        const hasMine = Object.keys(mine).length > 0;
+        const TYPES = [['all', 'All'], ['figure', 'Figures'], ['party', 'Parties'], ['nation', 'Nations'], ['house', 'Houses'], ['body', 'Bodies']];
+        const ERAS = [['all', 'Any era'], ['Contemporary', 'Active'], ['Historical', 'Historical']];
+        let type = 'all', era = 'all', open = '';
+        const mk = (box, list, get, set) => list.forEach(([k, l]) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'ent-chip'; b.textContent = l;
+            b.setAttribute('aria-pressed', k === get() ? 'true' : 'false'); b.onclick = () => { set(k); box.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false')); draw(); }; box.append(b); });
+        mk(document.getElementById('ent-types'), TYPES, () => type, k => type = k);
+        mk(document.getElementById('ent-eras'), ERAS, () => era, k => era = k);
+        document.getElementById('ent-search').oninput = draw;
+        function details(it) {
+            const d = document.createElement('div'); d.className = 'ent-by';
+            const vals = it.s.map((s, i) => [HV_ENTITY_VALUES[i], s]).filter(x => x[1] !== 0).sort((a, b) => Math.abs(b[1]) - Math.abs(a[1])).slice(0, 12);
+            const cat = v => Object.keys(resultsMapping).find(c => v in resultsMapping[c]);
+            const h = document.createElement('span'); h.className = 'ent-eyebrow'; h.textContent = 'Strongest stances'; d.append(h);
+            const ul = document.createElement('ul'); ul.style.cssText = 'margin:4px 0;padding-left:18px';
+            vals.forEach(([v, s]) => { const li = document.createElement('li'); li.textContent = HV.nameOf(cat(v), v) + ': ' + (s > 0 ? '+' : '\u2212') + Math.abs(s / 100).toFixed(2); ul.append(li); });
+            d.append(ul); return d;
+        }
+        function draw() {
+            const q = document.getElementById('ent-search').value.trim().toLowerCase();
+            let list = HV_ENTITIES.filter(e => (type === 'all' || e.t === type) && (era === 'all' || e.e === era) && (!q || e.n.toLowerCase().includes(q)));
+            list = hasMine ? list.sort((a, b) => mine[b.i] - mine[a.i]) : list.sort((a, b) => a.n.localeCompare(b.n));
+            document.getElementById('ent-count').textContent = list.length + ' entities' + (hasMine ? ', closest to you first' : '');
+            const box = document.getElementById('ent-list'); box.innerHTML = '';
+            list.slice(0, 200).forEach(e => {
+                const b = document.createElement('button'); b.type = 'button'; b.className = 'ent-row' + (open === e.i ? ' on' : '');
+                const l = document.createElement('span'); l.className = 'ent-inl'; l.append(HVEntities.media(e, 32), e.n + ' \u00b7 ' + [e.t, e.e].join(' \u00b7 '));
+                b.append(l); if (hasMine) { const m = document.createElement('span'); m.className = 'ent-mono'; m.textContent = mine[e.i].toFixed(0) + '%'; b.append(m); }
+                b.onclick = () => { open = open === e.i ? '' : e.i; draw(); }; box.append(b);
+                if (open === e.i) box.append(details(e));
+            });
+            if (list.length > 200) { const p = document.createElement('p'); p.className = 'ent-hint'; p.textContent = 'Showing the first 200. Search or filter to narrow it down.'; box.append(p); }
+        }
+        draw();
+    </script>
+</body>
+</html>

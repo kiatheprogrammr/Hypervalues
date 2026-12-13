@@ -2,7 +2,7 @@
 (function loadScheme() {
     if (document.querySelector('link[href^="style-hv.css"]')) return;
     const link = document.createElement('link');
-    link.rel = 'stylesheet'; link.href = 'style-hv.css?v=4.21.1';
+    link.rel = 'stylesheet'; link.href = 'style-hv.css?v=4.3';
     document.head.appendChild(link);
 })();
 
@@ -88,7 +88,7 @@ function buildTopbar() {
     brand.className = 'hv-brand'; brand.href = 'index.html'; brand.setAttribute('aria-label', 'Hypervalues, home');
     const logo = document.createElement('span'); logo.className = 'brand-mark'; logo.textContent = 'H'; logo.setAttribute('aria-hidden', 'true');
     const name = document.createElement('span'); name.textContent = 'Hypervalues';
-    const ver = document.createElement('span'); ver.className = 'hv-ver'; ver.textContent = 'v4.0';
+    const ver = document.createElement('span'); ver.className = 'hv-ver'; ver.textContent = 'v4.3';
     brand.append(logo, name, ver);
 
     const nav = document.createElement('nav');

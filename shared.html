@@ -20,6 +20,12 @@
         <div id="explain-panel" class="ins-section"></div>
         <div id="radar-panel" class="ins-section"></div>
         <div id="map-panel" class="ins-section"></div>
+        <div id="ent-figures" class="ins-section ent-section"></div>
+        <div id="ent-parties" class="ins-section ent-section"></div>
+        <div id="ent-nations" class="ins-section ent-section"></div>
+        <div id="ent-bodies" class="ins-section ent-section"></div>
+        <div id="ent-map" class="ins-section ent-section"></div>
+        <div id="ent-reading" class="ins-section ent-section"></div>
 
         <div class="button-container">
             <div id="share-actions" class="download-row">
@@ -35,11 +41,15 @@
     <script src="data.js"></script>
     <script src="ideology_matrix.js"></script>
     <script src="scoring.js"></script>
+    <script src="entities.js"></script>
+    <script src="world_data.js"></script>
+    <script src="books.js"></script>
+    <script src="entity_match.js"></script>
     <script src="share.js"></script>
     <script src="insights.js"></script>
     <script>
         const byId = id => document.getElementById(id);
-        const PANELS = ['results-panel', 'values-container', 'explain-panel', 'radar-panel', 'map-panel'];
+        const PANELS = ['results-panel', 'values-container', 'explain-panel', 'radar-panel', 'map-panel', 'ent-figures', 'ent-parties', 'ent-nations', 'ent-bodies', 'ent-map', 'ent-reading'];
 
         function codeFromHash() {
             const match = location.hash.match(/[#&]r=([A-Za-z0-9_-]+)/);
@@ -78,6 +88,7 @@
             } else {
                 ['explain-panel', 'radar-panel', 'map-panel'].forEach(id => { byId(id).style.display = 'none'; });
             }
+            if (ranked.length) HVEntities.renderAll({ figures: 'ent-figures', parties: 'ent-parties', nations: 'ent-nations', bodies: 'ent-bodies', map: 'ent-map', reading: 'ent-reading' }, shared);
             if (typeof fitNames === 'function') fitNames();
 
             byId('compare-button').onclick = () => { location.href = 'compare.html#b=' + code; };

@@ -13,7 +13,7 @@
     <div class="main-container">
         <div class="title-container">
             <h1>HyperValues</h1>
-            <span class="version-text">v4.0</span>
+            <span class="version-text">v4.3</span>
             <span id="custom-badge" style="display:none; margin-left:8px; padding:5px 10px; border-radius:999px; background:var(--accent-soft); color:var(--text-primary); font-size:0.75rem; font-weight:700; letter-spacing:1px;">CUSTOM</span>
         </div>
 
@@ -31,6 +31,12 @@
         <div id="radar-panel" class="ins-section" style="display: none;"></div>
         <div id="map-panel" class="ins-section" style="display: none;"></div>
         <div id="ideology-map" class="ins-section" style="display: none;"></div>
+        <div id="ent-figures" class="ins-section ent-section" style="display: none;"></div>
+        <div id="ent-parties" class="ins-section ent-section" style="display: none;"></div>
+        <div id="ent-nations" class="ins-section ent-section" style="display: none;"></div>
+        <div id="ent-bodies" class="ins-section ent-section" style="display: none;"></div>
+        <div id="ent-map" class="ins-section ent-section" style="display: none;"></div>
+        <div id="ent-reading" class="ins-section ent-section" style="display: none;"></div>
 
         <div class="button-container">
             <button id="clear-button" style="display: none;">Clear all</button>
@@ -60,6 +66,10 @@
     <script src="ideology_history.js"></script>
     <script src="ideology_map_3d.js"></script>
     <script src="scoring.js"></script>
+    <script src="entities.js"></script>
+    <script src="world_data.js"></script>
+    <script src="books.js"></script>
+    <script src="entity_match.js"></script>
     <script src="share.js"></script>
     <script src="insights.js"></script>
     <script src="share_image.js"></script>
@@ -148,7 +158,7 @@
             labelDiv.innerHTML = '';
             closestList.innerHTML = '';
             closestSection.style.display = 'none';
-            ['explain-panel', 'radar-panel', 'map-panel', 'ideology-map'].forEach(id => { byId(id).style.display = 'none'; });
+            ['explain-panel', 'radar-panel', 'map-panel', 'ideology-map', 'ent-figures', 'ent-parties', 'ent-nations', 'ent-bodies', 'ent-map', 'ent-reading'].forEach(id => { byId(id).style.display = 'none'; });
 
             const touched = categories.some(category => answers[category]);
             panel.style.display = touched ? '' : 'none';
@@ -218,6 +228,7 @@
                 HVInsights.renderRadar(byId('radar-panel'), answers, ranked.slice(0, 3));
                 HVInsights.renderMap(byId('map-panel'), [{ name: 'You', answers }]);
                 HV3DMap.render(byId('ideology-map'), { answers, selected: best.label });
+                HVEntities.renderAll({ figures: 'ent-figures', parties: 'ent-parties', nations: 'ent-nations', bodies: 'ent-bodies', map: 'ent-map', reading: 'ent-reading' }, answers);
             }
         }
 

@@ -1,0 +1,920 @@
+[
+ {
+  "id": "mikhail-bakunin",
+  "name": "Mikhail Bakunin",
+  "type": "figure",
+  "wiki": "Mikhail_Bakunin"
+ },
+ {
+  "id": "pierre-joseph-proudhon",
+  "name": "Pierre-Joseph Proudhon",
+  "type": "figure",
+  "wiki": "Pierre-Joseph_Proudhon"
+ },
+ {
+  "id": "max-stirner",
+  "name": "Max Stirner",
+  "type": "figure",
+  "wiki": "Max_Stirner"
+ },
+ {
+  "id": "ruhollah-khomeini",
+  "name": "Ruhollah Khomeini",
+  "type": "figure",
+  "wiki": "Ruhollah_Khomeini"
+ },
+ {
+  "id": "henry-george",
+  "name": "Henry George",
+  "type": "figure",
+  "wiki": "Henry_George"
+ },
+ {
+  "id": "friedrich-hayek",
+  "name": "Friedrich Hayek",
+  "type": "figure",
+  "wiki": "Friedrich_Hayek"
+ },
+ {
+  "id": "roman-republic",
+  "name": "Roman Republic",
+  "type": "nation",
+  "wiki": "Roman_Republic"
+ },
+ {
+  "id": "revolutionary-catalonia-1936",
+  "name": "Revolutionary Catalonia 1936",
+  "type": "nation",
+  "wiki": "Revolutionary_Catalonia"
+ },
+ {
+  "id": "qing-dynasty",
+  "name": "Qing Dynasty",
+  "type": "nation",
+  "wiki": "Qing_dynasty"
+ },
+ {
+  "id": "ottoman-empire",
+  "name": "Ottoman Empire",
+  "type": "nation",
+  "wiki": "Ottoman_Empire"
+ },
+ {
+  "id": "uk-conservative-party",
+  "name": "UK Conservative Party",
+  "type": "party",
+  "wiki": "Conservative_Party_(UK)"
+ },
+ {
+  "id": "fidesz",
+  "name": "Fidesz",
+  "type": "party",
+  "wiki": "Fidesz"
+ },
+ {
+  "id": "bharatiya-janata-party",
+  "name": "Bharatiya Janata Party",
+  "type": "party",
+  "wiki": "Bharatiya_Janata_Party"
+ },
+ {
+  "id": "bolsheviks",
+  "name": "Bolsheviks",
+  "type": "party",
+  "wiki": "Bolsheviks"
+ },
+ {
+  "id": "friedrich-engels",
+  "name": "Friedrich Engels",
+  "type": "figure",
+  "wiki": "Friedrich_Engels"
+ },
+ {
+  "id": "eduard-bernstein",
+  "name": "Eduard Bernstein",
+  "type": "figure",
+  "wiki": "Eduard_Bernstein"
+ },
+ {
+  "id": "napoleon-bonaparte",
+  "name": "Napoleon Bonaparte",
+  "type": "figure",
+  "wiki": "Napoleon"
+ },
+ {
+  "id": "gamal-abdel-nasser",
+  "name": "Gamal Abdel Nasser",
+  "type": "figure",
+  "wiki": "Gamal_Abdel_Nasser"
+ },
+ {
+  "id": "antonio-de-oliveira-salazar",
+  "name": "António de Oliveira Salazar",
+  "type": "figure",
+  "wiki": "António_de_Oliveira_Salazar"
+ },
+ {
+  "id": "roman-empire",
+  "name": "Roman Empire",
+  "type": "nation",
+  "wiki": "Roman_Empire"
+ },
+ {
+  "id": "byzantine-empire",
+  "name": "Byzantine Empire",
+  "type": "nation",
+  "wiki": "Byzantine_Empire"
+ },
+ {
+  "id": "mongol-empire",
+  "name": "Mongol Empire",
+  "type": "nation",
+  "wiki": "Mongol_Empire"
+ },
+ {
+  "id": "sparta",
+  "name": "Sparta",
+  "type": "nation",
+  "wiki": "Sparta"
+ },
+ {
+  "id": "free-territory-of-ukraine",
+  "name": "Free Territory of Ukraine",
+  "type": "nation",
+  "wiki": "Free_Territory"
+ },
+ {
+  "id": "pinochet-s-chile",
+  "name": "Pinochet's Chile",
+  "type": "nation",
+  "wiki": "Military_dictatorship_of_Chile"
+ },
+ {
+  "id": "labour-party-of-sweden",
+  "name": "Labour Party of Sweden",
+  "type": "party",
+  "wiki": "Swedish_Social_Democratic_Party"
+ },
+ {
+  "id": "la-france-insoumise",
+  "name": "La France Insoumise",
+  "type": "party",
+  "wiki": "La_France_Insoumise"
+ },
+ {
+  "id": "liberal-democrats",
+  "name": "Liberal Democrats",
+  "type": "party",
+  "wiki": "Liberal_Democrats_(UK)"
+ },
+ {
+  "id": "law-and-justice",
+  "name": "Law and Justice",
+  "type": "party",
+  "wiki": "Law_and_Justice"
+ },
+ {
+  "id": "justice-and-development-party",
+  "name": "Justice and Development Party",
+  "type": "party",
+  "wiki": "Justice_and_Development_Party_(Turkey)"
+ },
+ {
+  "id": "conservative-party-of-canada",
+  "name": "Conservative Party of Canada",
+  "type": "party",
+  "wiki": "Conservative_Party_of_Canada"
+ },
+ {
+  "id": "liberal-party-of-canada",
+  "name": "Liberal Party of Canada",
+  "type": "party",
+  "wiki": "Liberal_Party_of_Canada"
+ },
+ {
+  "id": "workers-party-of-korea",
+  "name": "Workers' Party of Korea",
+  "type": "party",
+  "wiki": "Workers'_Party_of_Korea"
+ },
+ {
+  "id": "green-party-of-the-united-states",
+  "name": "Green Party of the United States",
+  "type": "party",
+  "wiki": "Green_Party_of_the_United_States"
+ },
+ {
+  "id": "carthage",
+  "name": "Carthage",
+  "type": "nation",
+  "wiki": "Carthage"
+ },
+ {
+  "id": "achaemenid-empire",
+  "name": "Achaemenid Empire",
+  "type": "nation",
+  "wiki": "Achaemenid_Empire"
+ },
+ {
+  "id": "mali-empire",
+  "name": "Mali Empire",
+  "type": "nation",
+  "wiki": "Mali_Empire"
+ },
+ {
+  "id": "han-dynasty",
+  "name": "Han Dynasty",
+  "type": "nation",
+  "wiki": "Han_dynasty"
+ },
+ {
+  "id": "ming-dynasty",
+  "name": "Ming Dynasty",
+  "type": "nation",
+  "wiki": "Ming_dynasty"
+ },
+ {
+  "id": "mughal-empire",
+  "name": "Mughal Empire",
+  "type": "nation",
+  "wiki": "Mughal_Empire"
+ },
+ {
+  "id": "spanish-second-republic",
+  "name": "Spanish Second Republic",
+  "type": "nation",
+  "wiki": "Spanish_Republic_(1931–1939)"
+ },
+ {
+  "id": "republic-of-china-1912-1949",
+  "name": "Republic of China 1912-1949",
+  "type": "nation",
+  "wiki": "Republic_of_China_(1912–1949)"
+ },
+ {
+  "id": "allende-s-chile",
+  "name": "Allende's Chile",
+  "type": "nation",
+  "wiki": "Presidency_of_Salvador_Allende"
+ },
+ {
+  "id": "house-of-tudor",
+  "name": "House of Tudor",
+  "type": "house",
+  "wiki": "House_of_Tudor"
+ },
+ {
+  "id": "house-of-bernadotte",
+  "name": "House of Bernadotte",
+  "type": "house",
+  "wiki": "House_of_Bernadotte"
+ },
+ {
+  "id": "capetian-dynasty",
+  "name": "Capetian Dynasty",
+  "type": "house",
+  "wiki": "Capetian_dynasty"
+ },
+ {
+  "id": "house-of-stuart",
+  "name": "House of Stuart",
+  "type": "house",
+  "wiki": "House_of_Stuart"
+ },
+ {
+  "id": "nicholas-ii",
+  "name": "Nicholas II",
+  "type": "figure",
+  "wiki": "Nicholas_II_of_Russia"
+ },
+ {
+  "id": "olof-palme",
+  "name": "Olof Palme",
+  "type": "figure",
+  "wiki": "Olof_Palme"
+ },
+ {
+  "id": "helmut-kohl",
+  "name": "Helmut Kohl",
+  "type": "figure",
+  "wiki": "Helmut_Kohl"
+ },
+ {
+  "id": "ludwig-erhard",
+  "name": "Ludwig Erhard",
+  "type": "figure",
+  "wiki": "Ludwig_Erhard"
+ },
+ {
+  "id": "tories-uk",
+  "name": "Tories (UK)",
+  "type": "party",
+  "wiki": "Tories_(British_political_party)"
+ },
+ {
+  "id": "girondins",
+  "name": "Girondins",
+  "type": "party",
+  "wiki": "Girondins"
+ },
+ {
+  "id": "centre-party-germany",
+  "name": "Centre Party (Germany)",
+  "type": "party",
+  "wiki": "Centre_Party_(Germany)"
+ },
+ {
+  "id": "communist-party-of-germany",
+  "name": "Communist Party of Germany",
+  "type": "party",
+  "wiki": "Communist_Party_of_Germany"
+ },
+ {
+  "id": "german-national-people-s-party",
+  "name": "German National People's Party",
+  "type": "party",
+  "wiki": "German_National_People's_Party"
+ },
+ {
+  "id": "german-democratic-party",
+  "name": "German Democratic Party",
+  "type": "party",
+  "wiki": "German_Democratic_Party"
+ },
+ {
+  "id": "communist-party-usa",
+  "name": "Communist Party USA",
+  "type": "party",
+  "wiki": "Communist_Party_USA"
+ },
+ {
+  "id": "roman-senate",
+  "name": "Roman Senate",
+  "type": "body",
+  "wiki": "Roman_Senate"
+ },
+ {
+  "id": "council-of-ten",
+  "name": "Council of Ten",
+  "type": "body",
+  "wiki": "Council_of_Ten"
+ },
+ {
+  "id": "politburo-of-the-soviet-union",
+  "name": "Politburo of the Soviet Union",
+  "type": "body",
+  "wiki": "Politburo_of_the_Central_Committee_of_the_Communist_Party_of_the_Soviet_Union"
+ },
+ {
+  "id": "politburo-standing-committee-of-china",
+  "name": "Politburo Standing Committee of China",
+  "type": "body",
+  "wiki": "Politburo_Standing_Committee_of_the_Chinese_Communist_Party"
+ },
+ {
+  "id": "united-nations-security-council",
+  "name": "United Nations Security Council",
+  "type": "body",
+  "wiki": "United_Nations_Security_Council"
+ },
+ {
+  "id": "holy-see",
+  "name": "Holy See",
+  "type": "body",
+  "wiki": "Holy_See"
+ },
+ {
+  "id": "guardian-council-of-iran",
+  "name": "Guardian Council of Iran",
+  "type": "body",
+  "wiki": "Guardian_Council"
+ },
+ {
+  "id": "hanseatic-league",
+  "name": "Hanseatic League",
+  "type": "body",
+  "wiki": "Hanseatic_League"
+ },
+ {
+  "id": "nato",
+  "name": "NATO",
+  "type": "body",
+  "wiki": "NATO"
+ },
+ {
+  "id": "warsaw-pact",
+  "name": "Warsaw Pact",
+  "type": "body",
+  "wiki": "Warsaw_Pact"
+ },
+ {
+  "id": "comintern",
+  "name": "Comintern",
+  "type": "body",
+  "wiki": "Communist_International"
+ },
+ {
+  "id": "vlaams-belang",
+  "name": "Vlaams Belang",
+  "type": "party",
+  "wiki": "Vlaams_Belang"
+ },
+ {
+  "id": "reformist-movement",
+  "name": "Reformist Movement",
+  "type": "party",
+  "wiki": "Reformist_Movement"
+ },
+ {
+  "id": "socialist-party-belgium",
+  "name": "Socialist Party (Belgium)",
+  "type": "party",
+  "wiki": "Socialist_Party_(Belgium)"
+ },
+ {
+  "id": "workers-party-of-belgium",
+  "name": "Workers' Party of Belgium",
+  "type": "party",
+  "wiki": "Workers'_Party_of_Belgium"
+ },
+ {
+  "id": "revival-bulgaria",
+  "name": "Revival (Bulgaria)",
+  "type": "party",
+  "wiki": "Revival_(Bulgarian_political_party)"
+ },
+ {
+  "id": "mozemo",
+  "name": "Možemo!",
+  "type": "party",
+  "wiki": "Možemo!"
+ },
+ {
+  "id": "democratic-rally",
+  "name": "Democratic Rally",
+  "type": "party",
+  "wiki": "Democratic_Rally"
+ },
+ {
+  "id": "progressive-party-of-working-people",
+  "name": "Progressive Party of Working People",
+  "type": "party",
+  "wiki": "AKEL"
+ },
+ {
+  "id": "elam",
+  "name": "ELAM",
+  "type": "party",
+  "wiki": "National_Popular_Front"
+ },
+ {
+  "id": "moderates-denmark",
+  "name": "Moderates (Denmark)",
+  "type": "party",
+  "wiki": "Moderates_(Denmark)"
+ },
+ {
+  "id": "conservative-people-s-party-denmark",
+  "name": "Conservative People's Party (Denmark)",
+  "type": "party",
+  "wiki": "Conservative_People's_Party_(Denmark)"
+ },
+ {
+  "id": "red-green-alliance-denmark",
+  "name": "Red–Green Alliance (Denmark)",
+  "type": "party",
+  "wiki": "Red–Green_Alliance_(Denmark)"
+ },
+ {
+  "id": "centre-party-finland",
+  "name": "Centre Party (Finland)",
+  "type": "party",
+  "wiki": "Centre_Party_(Finland)"
+ },
+ {
+  "id": "green-league",
+  "name": "Green League",
+  "type": "party",
+  "wiki": "Green_League"
+ },
+ {
+  "id": "left-alliance-finland",
+  "name": "Left Alliance (Finland)",
+  "type": "party",
+  "wiki": "Left_Alliance_(Finland)"
+ },
+ {
+  "id": "swedish-people-s-party-of-finland",
+  "name": "Swedish People's Party of Finland",
+  "type": "party",
+  "wiki": "Swedish_People's_Party_of_Finland"
+ },
+ {
+  "id": "socialist-party-france",
+  "name": "Socialist Party (France)",
+  "type": "party",
+  "wiki": "Socialist_Party_(France)"
+ },
+ {
+  "id": "pasok",
+  "name": "PASOK",
+  "type": "party",
+  "wiki": "PASOK"
+ },
+ {
+  "id": "communist-party-of-greece",
+  "name": "Communist Party of Greece",
+  "type": "party",
+  "wiki": "Communist_Party_of_Greece"
+ },
+ {
+  "id": "greek-solution",
+  "name": "Greek Solution",
+  "type": "party",
+  "wiki": "Greek_Solution"
+ },
+ {
+  "id": "niki-political-party",
+  "name": "Niki (political party)",
+  "type": "party",
+  "wiki": "Niki_(political_party)"
+ },
+ {
+  "id": "tisza-party",
+  "name": "Tisza Party",
+  "type": "party",
+  "wiki": "Tisza_Party"
+ },
+ {
+  "id": "aontu",
+  "name": "Aontú",
+  "type": "party",
+  "wiki": "Aontú"
+ },
+ {
+  "id": "lega",
+  "name": "Lega",
+  "type": "party",
+  "wiki": "Lega_Nord"
+ },
+ {
+  "id": "forza-italia",
+  "name": "Forza Italia",
+  "type": "party",
+  "wiki": "Forza_Italia"
+ },
+ {
+  "id": "greens-and-left-alliance",
+  "name": "Greens and Left Alliance",
+  "type": "party",
+  "wiki": "Greens_and_Left_Alliance"
+ },
+ {
+  "id": "action-italy",
+  "name": "Action (Italy)",
+  "type": "party",
+  "wiki": "Action_(political_party)"
+ },
+ {
+  "id": "italia-viva",
+  "name": "Italia Viva",
+  "type": "party",
+  "wiki": "Italia_Viva"
+ },
+ {
+  "id": "south-tyrolean-people-s-party",
+  "name": "South Tyrolean People's Party",
+  "type": "party",
+  "wiki": "South_Tyrolean_People's_Party"
+ },
+ {
+  "id": "national-alliance-latvia",
+  "name": "National Alliance (Latvia)",
+  "type": "party",
+  "wiki": "National_Alliance_(Latvia)"
+ },
+ {
+  "id": "latvia-first",
+  "name": "Latvia First",
+  "type": "party",
+  "wiki": "Latvia_First"
+ },
+ {
+  "id": "the-progressives-latvia",
+  "name": "The Progressives (Latvia)",
+  "type": "party",
+  "wiki": "The_Progressives_(Latvia)"
+ },
+ {
+  "id": "homeland-union",
+  "name": "Homeland Union",
+  "type": "party",
+  "wiki": "Homeland_Union"
+ },
+ {
+  "id": "social-democratic-party-of-lithuania",
+  "name": "Social Democratic Party of Lithuania",
+  "type": "party",
+  "wiki": "Social_Democratic_Party_of_Lithuania"
+ },
+ {
+  "id": "dawn-of-nemunas",
+  "name": "Dawn of Nemunas",
+  "type": "party",
+  "wiki": "Dawn_of_Nemunas"
+ },
+ {
+  "id": "farmers-and-greens-union",
+  "name": "Farmers and Greens Union",
+  "type": "party",
+  "wiki": "Lithuanian_Farmers_and_Greens_Union"
+ },
+ {
+  "id": "party-for-freedom",
+  "name": "Party for Freedom",
+  "type": "party",
+  "wiki": "Party_for_Freedom"
+ },
+ {
+  "id": "democrats-66",
+  "name": "Democrats 66",
+  "type": "party",
+  "wiki": "Democrats_66"
+ },
+ {
+  "id": "groenlinks-pvda",
+  "name": "GroenLinks–PvdA",
+  "type": "party",
+  "wiki": "GroenLinks–PvdA"
+ },
+ {
+  "id": "christian-democratic-appeal",
+  "name": "Christian Democratic Appeal",
+  "type": "party",
+  "wiki": "Christian_Democratic_Appeal"
+ },
+ {
+  "id": "christianunion",
+  "name": "ChristianUnion",
+  "type": "party",
+  "wiki": "ChristianUnion_(Netherlands)"
+ },
+ {
+  "id": "denk",
+  "name": "DENK",
+  "type": "party",
+  "wiki": "DENK"
+ },
+ {
+  "id": "civic-platform",
+  "name": "Civic Platform",
+  "type": "party",
+  "wiki": "Civic_Platform"
+ },
+ {
+  "id": "confederation-liberty-and-independence",
+  "name": "Confederation Liberty and Independence",
+  "type": "party",
+  "wiki": "Confederation_Liberty_and_Independence"
+ },
+ {
+  "id": "confederation-of-the-polish-crown",
+  "name": "Confederation of the Polish Crown",
+  "type": "party",
+  "wiki": "Confederation_of_the_Polish_Crown"
+ },
+ {
+  "id": "razem",
+  "name": "Razem",
+  "type": "party",
+  "wiki": "Razem"
+ },
+ {
+  "id": "socialist-party-portugal",
+  "name": "Socialist Party (Portugal)",
+  "type": "party",
+  "wiki": "Socialist_Party_(Portugal)"
+ },
+ {
+  "id": "social-democratic-party-portugal",
+  "name": "Social Democratic Party (Portugal)",
+  "type": "party",
+  "wiki": "Social_Democratic_Party_(Portugal)"
+ },
+ {
+  "id": "sos-romania",
+  "name": "SOS Romania",
+  "type": "party",
+  "wiki": "SOS_Romania"
+ },
+ {
+  "id": "party-of-young-people",
+  "name": "Party of Young People",
+  "type": "party",
+  "wiki": "Party_of_Young_People"
+ },
+ {
+  "id": "progressive-slovakia",
+  "name": "Progressive Slovakia",
+  "type": "party",
+  "wiki": "Progressive_Slovakia"
+ },
+ {
+  "id": "christian-democratic-movement-slovakia",
+  "name": "Christian Democratic Movement (Slovakia)",
+  "type": "party",
+  "wiki": "Christian_Democratic_Movement_(Slovakia)"
+ },
+ {
+  "id": "together-for-catalonia",
+  "name": "Together for Catalonia",
+  "type": "party",
+  "wiki": "Together_for_Catalonia"
+ },
+ {
+  "id": "eh-bildu",
+  "name": "EH Bildu",
+  "type": "party",
+  "wiki": "EH_Bildu"
+ },
+ {
+  "id": "basque-nationalist-party",
+  "name": "Basque Nationalist Party",
+  "type": "party",
+  "wiki": "Basque_Nationalist_Party"
+ },
+ {
+  "id": "canarian-coalition",
+  "name": "Canarian Coalition",
+  "type": "party",
+  "wiki": "Canarian_Coalition"
+ },
+ {
+  "id": "galician-nationalist-bloc",
+  "name": "Galician Nationalist Bloc",
+  "type": "party",
+  "wiki": "Galician_Nationalist_Bloc"
+ },
+ {
+  "id": "green-party-sweden",
+  "name": "Green Party (Sweden)",
+  "type": "party",
+  "wiki": "Green_Party_(Sweden)"
+ },
+ {
+  "id": "republican-people-s-party",
+  "name": "Republican People's Party",
+  "type": "party",
+  "wiki": "Republican_People's_Party_(Turkey)"
+ },
+ {
+  "id": "nationalist-movement-party",
+  "name": "Nationalist Movement Party",
+  "type": "party",
+  "wiki": "Nationalist_Movement_Party"
+ },
+ {
+  "id": "yesh-atid",
+  "name": "Yesh Atid",
+  "type": "party",
+  "wiki": "Yesh_Atid"
+ },
+ {
+  "id": "democratic-alliance-south-africa",
+  "name": "Democratic Alliance (South Africa)",
+  "type": "party",
+  "wiki": "Democratic_Alliance_(South_Africa)"
+ },
+ {
+  "id": "all-progressives-congress",
+  "name": "All Progressives Congress",
+  "type": "party",
+  "wiki": "All_Progressives_Congress"
+ },
+ {
+  "id": "pakistan-tehreek-e-insaf",
+  "name": "Pakistan Tehreek-e-Insaf",
+  "type": "party",
+  "wiki": "Pakistan_Tehreek-e-Insaf"
+ },
+ {
+  "id": "union-of-the-right-for-the-republic",
+  "name": "Union of the Right for the Republic",
+  "type": "party",
+  "wiki": "Union_of_the_Right_for_the_Republic"
+ },
+ {
+  "id": "european-conservatives-and-reformists-ecr",
+  "name": "European Conservatives and Reformists (ECR)",
+  "type": "party",
+  "wiki": "European_Conservatives_and_Reformists"
+ },
+ {
+  "id": "europe-of-sovereign-nations-esn",
+  "name": "Europe of Sovereign Nations (ESN)",
+  "type": "party",
+  "wiki": "Europe_of_Sovereign_Nations"
+ },
+ {
+  "id": "european-christian-political-movement-ecpm",
+  "name": "European Christian Political Movement (ECPM)",
+  "type": "party",
+  "wiki": "European_Christian_Political_Movement"
+ },
+ {
+  "id": "identity-and-democracy-id",
+  "name": "Identity and Democracy (ID)",
+  "type": "party",
+  "wiki": "Identity_and_Democracy"
+ },
+ {
+  "id": "europe-of-nations-and-freedom-enf",
+  "name": "Europe of Nations and Freedom (ENF)",
+  "type": "party",
+  "wiki": "Europe_of_Nations_and_Freedom"
+ },
+ {
+  "id": "europe-of-freedom-and-direct-democracy-efdd",
+  "name": "Europe of Freedom and Direct Democracy (EFDD)",
+  "type": "party",
+  "wiki": "Europe_of_Freedom_and_Direct_Democracy"
+ },
+ {
+  "id": "benjamin-disraeli",
+  "name": "Benjamin Disraeli",
+  "type": "figure",
+  "wiki": "Benjamin_Disraeli"
+ },
+ {
+  "id": "william-ewart-gladstone",
+  "name": "William Ewart Gladstone",
+  "type": "figure",
+  "wiki": "William_Ewart_Gladstone"
+ },
+ {
+  "id": "friedrich-list",
+  "name": "Friedrich List",
+  "type": "figure",
+  "wiki": "Friedrich_List"
+ },
+ {
+  "id": "gustav-stresemann",
+  "name": "Gustav Stresemann",
+  "type": "figure",
+  "wiki": "Gustav_Stresemann"
+ },
+ {
+  "id": "kim-il-sung",
+  "name": "Kim Il Sung",
+  "type": "figure",
+  "wiki": "Kim_Il_Sung"
+ },
+ {
+  "id": "abul-a-la-maududi",
+  "name": "Abul A'la Maududi",
+  "type": "figure",
+  "wiki": "Abul_A'la_Maududi"
+ },
+ {
+  "id": "olaf-scholz",
+  "name": "Olaf Scholz",
+  "type": "figure",
+  "wiki": "Olaf_Scholz"
+ },
+ {
+  "id": "volodymyr-zelenskyy",
+  "name": "Volodymyr Zelenskyy",
+  "type": "figure",
+  "wiki": "Volodymyr_Zelenskyy"
+ },
+ {
+  "id": "ursula-von-der-leyen",
+  "name": "Ursula von der Leyen",
+  "type": "figure",
+  "wiki": "Ursula_von_der_Leyen"
+ },
+ {
+  "id": "marine-le-pen",
+  "name": "Marine Le Pen",
+  "type": "figure",
+  "wiki": "Marine_Le_Pen"
+ },
+ {
+  "id": "meiji-japan",
+  "name": "Meiji Japan",
+  "type": "nation",
+  "wiki": "Meiji_era"
+ },
+ {
+  "id": "song-dynasty",
+  "name": "Song Dynasty",
+  "type": "nation",
+  "wiki": "Song_dynasty"
+ },
+ {
+  "id": "kievan-rus",
+  "name": "Kievan Rus'",
+  "type": "nation",
+  "wiki": "Kievan_Rus'"
+ }
+]
